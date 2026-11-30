@@ -1,66 +1,48 @@
-# Student Record and Academic Management System
+# Smart Library Management System
 
-**Unit:** Computational Thinking and Basic Programming (Unit 1)  
-**Application type:** Console-based Python prototype
+## Course
+Python Programming (IBM) - Unit 2: Data Structures and Collection Management
+
+## Project
+Smart Library Management System
 
 ## Objective
-Create a basic system to store student information and academic details, search records, calculate average marks, and display grades.
+To use Python Strings, Lists, Tuples, Sets and Dictionaries to store, organize, update, search and report library information.
 
-## Features
-- Add student details: roll number, name, department, semester
-- Record subject marks and attendance percentage
-- Calculate average marks and grade
-- Display all student records
-- Search using roll number
-- Validate duplicate roll numbers and invalid numeric input
-- Menu-driven console interface
+## Main Features
+1. Add Book
+2. Search Book by Title
+3. Update Book
+4. Delete Book
+5. Display All Books
+6. Find Books by Author
+7. Show Unique Categories
+8. Count Available Books
+9. Sort Books Alphabetically
+10. Exit
 
-## Requirements
-- Python 3.8 or later
-- No third-party packages required
+## Data Structures Used
+- String: titles, authors, categories and messages
+- List: complete library collection
+- Tuple: fixed ISBN information
+- Set: unique categories
+- Dictionary: complete book record
 
-## Run
-```bash
-python student_record_system.py
-```
+## How to Run
+1. Install Python 3.
+2. Open this folder in VS Code.
+3. Open `library_system.py`.
+4. Open Terminal in VS Code.
+5. Run:
+   `python library_system.py`
 
-## Grade scale used in this prototype
-| Average | Grade |
-|---|---|
-| 90-100 | A+ |
-| 80-89.99 | A |
-| 70-79.99 | B |
-| 60-69.99 | C |
-| 50-59.99 | D |
-| Below 50 | F |
+## Supporting Programs
+The `programs` folder contains separate demonstrations for strings, lists, tuples and sets.
 
-This is a simple prototype grading scale for demonstration. Follow your college's official grading rules if they differ.
+## Testing
+The project includes normal, boundary, invalid-input and duplicate-record test cases in the documentation.
 
-## Project structure
-```text
-Student_Record_Academic_Management_System/
-├── student_record_system.py
-├── README.md
-├── docs/
-│   ├── project_documentation.md
-│   ├── algorithms_pseudocode_flowcharts.md
-│   └── testing_report.md
-└── screenshots/
-    └── Add your program screenshots here
-```
-
-## GitHub upload
-Create a new **public** repository on GitHub, for example:
-`Student-Record-Academic-Management-System`
-
-Then run these commands from this project folder (replace USERNAME with your GitHub username):
-```bash
-git init
-git add .
-git commit -m "Initial commit: Student Record and Academic Management System"
-git branch -M main
-git remote add origin https://github.com/USERNAME/Student-Record-Academic-Management-System.git
-git push -u origin main
-```
-
-After pushing, copy the repository URL into the separate GitHub Repository Link Submission DOCX.
+## Student
+Siddhesh Pradip Vikhe
+FY B.Tech AI/ML
+Sanjivani University
